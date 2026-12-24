@@ -41,7 +41,7 @@
     </td>
     <td align="center" width="50%">
       <h3>🎓 <a href="UNIVERSIDADE.md">UNIVERSIDADE.md</a></h3>
-      <p>Missões da UnB: projetos acadêmicos por disciplina, do APC ao 9º semestre</p>
+      <p>Missões da UnB: projetos acadêmicos de disciplinas em 10 semestres</p>
       <img src="https://img.shields.io/badge/C%2B%2B_·_Go_·_Haskell-0d0d0d?style=flat" alt="C++, Go e Haskell" />
     </td>
   </tr>
@@ -120,7 +120,7 @@
 
 | Instituição | Curso | Detalhes |
 |---|---|---|
-| 🎓 **Universidade de Brasília (UnB)** | Licenciatura em Computação | 9º semestre · noturno · ingresso 2022/2 |
+| 🎓 **Universidade de Brasília (UnB)** | Licenciatura em Computação | 10º semestre · noturno · ingresso 2022/2 |
 | 🏆 **Hackathon do GDF** | 1ª edição — Participa DF | Participação ativa |
 | 🗄️ **SENAI** | Administrador de Banco de Dados | MySQL |
 
